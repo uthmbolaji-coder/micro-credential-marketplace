@@ -1,7 +1,7 @@
 ;; title: credential-marketplace
-;; version:
-;; summary:
-;; description:
+;; version: 1.0.0
+;; summary: Marketplace for trading transferable credentials
+;; description: Enables listing, trading, and transfer of non-soulbound credentials
 
 ;; traits
 ;;

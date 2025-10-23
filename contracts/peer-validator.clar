@@ -1,7 +1,7 @@
 ;; title: peer-validator
-;; version:
-;; summary:
-;; description:
+;; version: 1.0.0
+;; summary: Peer validation and endorsement system
+;; description: Enables reputation-weighted peer validations with quorum requirements
 
 ;; traits
 ;;
