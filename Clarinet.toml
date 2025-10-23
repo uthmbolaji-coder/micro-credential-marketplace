@@ -1,0 +1,43 @@
+[project]
+name = 'micro-credential-marketplace'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.credential-marketplace]
+path = 'contracts/credential-marketplace.clar'
+clarity_version = 3
+epoch = '3.1'
+
+[contracts.learning-verifier]
+path = 'contracts/learning-verifier.clar'
+clarity_version = 3
+epoch = '3.1'
+
+[contracts.micro-credentials]
+path = 'contracts/micro-credentials.clar'
+clarity_version = 3
+epoch = '3.1'
+
+[contracts.milestone-tracker]
+path = 'contracts/milestone-tracker.clar'
+clarity_version = 3
+epoch = '3.1'
+
+[contracts.peer-validator]
+path = 'contracts/peer-validator.clar'
+clarity_version = 3
+epoch = 'latest'
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
