@@ -1,7 +1,7 @@
 ;; title: micro-credentials
-;; version:
-;; summary:
-;; description:
+;; version: 1.0.0
+;; summary: Progressive NFT-based learning credentials that unlock through verified achievements
+;; description: SIP-009 compliant NFT system with soulbound characteristics and achievement levels
 
 ;; traits
 ;;

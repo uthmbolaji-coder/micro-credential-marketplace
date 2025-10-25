@@ -1,7 +1,7 @@
 ;; title: learning-verifier
-;; version:
-;; summary:
-;; description:
+;; version: 1.0.0
+;; summary: On-chain quiz verification and validation
+;; description: Validates quiz results using hash-based verification and threshold scoring
 
 ;; traits
 ;;
